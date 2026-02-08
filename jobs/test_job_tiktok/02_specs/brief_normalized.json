@@ -1,0 +1,64 @@
+{
+    "job_id": "test_job_tiktok",
+    "mode": "generate",
+    "business_context": {
+        "offer": "New Sneaker Launch",
+        "audience": "Gen Z",
+        "channel": "ads_social",
+        "platform_profile": "tiktok",
+        "objective": "awareness",
+        "cta": "Shop Now"
+    },
+    "goal": "Create a viral TikTok ad background",
+    "subject": {
+        "primary": "Floating sneaker",
+        "details": [
+            "Neon lights",
+            "Urban background"
+        ]
+    },
+    "constraints": {
+        "must": [
+            "Neon Blue",
+            "High Energy"
+        ],
+        "must_not": [
+            "Static",
+            "Boring"
+        ]
+    },
+    "quality_bar": {
+        "success_criteria": [
+            "Looks native to TikTok"
+        ],
+        "acceptable_variations": [
+            "Different angles"
+        ],
+        "deal_breakers": [
+            "Wrong Aspect Ratio"
+        ]
+    },
+    "output_specs": {
+        "aspect_ratio": "9:16",
+        "resolution": "2K"
+    },
+    "framing": {
+        "subject_anchor": "center",
+        "keep_subject_fully_visible": true,
+        "no_critical_content_near_edges": true,
+        "allow_reframe_if_needed": false
+    },
+    "safe_zones": {
+        "enabled": true,
+        "top_pct": 15,
+        "bottom_pct": 20,
+        "left_pct": 5,
+        "right_pct": 12
+    },
+    "text_in_image": {
+        "enabled": false,
+        "content_exact": "",
+        "placement": "",
+        "constraint": "NO_OTHER_TEXT"
+    }
+}

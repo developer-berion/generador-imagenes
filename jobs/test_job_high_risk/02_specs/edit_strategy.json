@@ -1,0 +1,7 @@
+{
+    "job_id": "test_job_high_risk",
+    "risk_level": "HIGH",
+    "strategy_selected": "reverse_engineer_and_recreate",
+    "fallback_suggested": true,
+    "reasoning": "User requested changing the entire pose of the subject which requires hallucinating new geometry, creating a high risk of artifacts."
+}

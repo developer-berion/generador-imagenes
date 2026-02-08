@@ -1,0 +1,891 @@
+{
+    "version": "1.0",
+    "cards": [
+        {
+            "id": "PHO_ULTRAREAL_MICRODETAIL",
+            "name": "UltraReal MicroDetail",
+            "recommended_for": [
+                "ads_social",
+                "org_social",
+                "web_banner",
+                "thumbnail"
+            ],
+            "best_ratios": [
+                "4:5",
+                "9:16",
+                "16:9",
+                "1:1"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "Photoreal, ultra-high fidelity micro-details: visible fabric weave, realistic skin pores (natural, not over-sharpened), lifelike eyes with natural catchlights, individual hair strands, true-to-life textures.",
+                "lighting": "Soft natural or diffused studio lighting, realistic shadows, balanced highlights, no harsh specular hotspots.",
+                "materials": "Realistic skin, natural teeth sheen (not glossy), fabric weave detail, subtle subsurface scattering, authentic surface roughness.",
+                "camera": "Eye-level, 50mm lens look, shallow depth of field, crisp focus on subject, natural perspective.",
+                "color_grade": "Neutral cinematic, accurate skin tones, controlled contrast.",
+                "avoid": "Plastic skin, uncanny eyes, over-sharpen halos, fake glossy teeth, HDR overcooked contrast."
+            }
+        },
+        {
+            "id": "PHO_CLEAN_CORPORATE_HEADSHOT",
+            "name": "Clean Corporate Headshot",
+            "recommended_for": [
+                "ads_social",
+                "org_social",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "4:5",
+                "1:1",
+                "9:16"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "Photoreal corporate portrait, clean and premium, minimal distractions, professional grooming, natural expression.",
+                "lighting": "Soft key light + gentle fill, subtle rim light, even exposure, no harsh shadows.",
+                "materials": "Natural skin texture, clean fabric, subtle hair detail.",
+                "camera": "85mm portrait look, shallow DOF, head-and-shoulders framing, centered composition.",
+                "color_grade": "Muted corporate, neutral whites, minimal saturation spikes.",
+                "avoid": "Beauty filter look, overly smooth skin, heavy vignette, extreme color cast."
+            }
+        },
+        {
+            "id": "PHO_PRODUCT_STUDIO_WHITE",
+            "name": "Product Studio White (Soft Shadow)",
+            "recommended_for": [
+                "ads_social",
+                "web_banner",
+                "thumbnail"
+            ],
+            "best_ratios": [
+                "1:1",
+                "4:5",
+                "16:9"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "Studio product photography on clean white background, premium catalog look, soft realistic shadows.",
+                "lighting": "Softbox lighting, controlled reflections, even illumination.",
+                "materials": "Accurate material roughness, clean edges, realistic highlights.",
+                "camera": "Product-centered, slight 3/4 angle, crisp focus, minimal distortion.",
+                "color_grade": "Clean neutral, true product colors.",
+                "avoid": "Dirty background, harsh reflections, warped geometry, color shifts."
+            }
+        },
+        {
+            "id": "PHO_LIFESTYLE_GOLDEN_HOUR",
+            "name": "Lifestyle Golden Hour (Warm Emotional)",
+            "recommended_for": [
+                "ads_social",
+                "org_social"
+            ],
+            "best_ratios": [
+                "4:5",
+                "9:16",
+                "1:1"
+            ],
+            "text_friendliness": "medium",
+            "blocks": {
+                "style_rendering": "Photoreal lifestyle scene, candid but composed, warm and emotionally inviting.",
+                "lighting": "Golden hour sunlight, soft warm highlights, gentle lens bloom (subtle).",
+                "materials": "Natural skin and fabric textures, warm specular highlights.",
+                "camera": "35–50mm look, shallow DOF, subject foreground separation.",
+                "color_grade": "Warm cinematic, soft contrast, skin-tone protected.",
+                "avoid": "Orange overcast skin, blown highlights, cluttered background."
+            }
+        },
+        {
+            "id": "PHO_MOODY_CINEMATIC",
+            "name": "Moody Cinematic (Drama)",
+            "recommended_for": [
+                "ads_social",
+                "thumbnail",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "16:9",
+                "4:5",
+                "9:16"
+            ],
+            "text_friendliness": "medium",
+            "blocks": {
+                "style_rendering": "Cinematic photoreal frame, dramatic atmosphere, controlled composition.",
+                "lighting": "Low-key lighting, motivated light sources, soft rim light, volumetric haze (subtle).",
+                "materials": "Realistic skin and fabric with deep shadows, controlled specular.",
+                "camera": "50mm look, shallow DOF, deliberate framing, clean silhouette.",
+                "color_grade": "Cinematic contrast, subtle teal/orange (light touch).",
+                "avoid": "Crushed blacks, neon oversaturation, muddy midtones."
+            }
+        },
+        {
+            "id": "3D_PIXARISH_FRIENDLY",
+            "name": "Pixar-ish Friendly 3D",
+            "recommended_for": [
+                "ads_social",
+                "org_social",
+                "thumbnail"
+            ],
+            "best_ratios": [
+                "9:16",
+                "4:5",
+                "1:1"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "High-quality stylized 3D, friendly character proportions, clean shapes, charming expressions, premium animation-studio vibe.",
+                "lighting": "Soft studio lighting, gentle key/fill, subtle rim light, smooth shadows.",
+                "materials": "Clean PBR materials, soft skin shader, glossy eyes (natural), fabric simplified but believable.",
+                "camera": "35–50mm look, centered character, clear silhouette, shallow DOF optional.",
+                "color_grade": "Bright but controlled, saturated accents, clean whites.",
+                "avoid": "Uncanny realism, noisy textures, overly sharp pores, messy backgrounds."
+            }
+        },
+        {
+            "id": "3D_CLAYMATION_PLASTICINE",
+            "name": "Claymation / Plasticine",
+            "recommended_for": [
+                "ads_social",
+                "org_social"
+            ],
+            "best_ratios": [
+                "9:16",
+                "4:5",
+                "1:1"
+            ],
+            "text_friendliness": "medium",
+            "blocks": {
+                "style_rendering": "Stop-motion clay look, visible fingerprints and soft imperfections, handcrafted charm.",
+                "lighting": "Soft studio lighting, gentle shadows, slightly warm practical feel.",
+                "materials": "Matte clay, subtle smudges, rounded edges.",
+                "camera": "Slightly wide 35mm look, medium shot, centered subject.",
+                "color_grade": "Warm playful palette, moderate contrast.",
+                "avoid": "Perfectly smooth surfaces, hyperreal pores, harsh specular."
+            }
+        },
+        {
+            "id": "3D_CERAMIC_PORCELAIN_GLOSS",
+            "name": "Ceramic / Porcelain Gloss",
+            "recommended_for": [
+                "ads_social",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "4:5",
+                "1:1",
+                "16:9"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "Stylized 3D ceramic/porcelain aesthetic, smooth surfaces with tasteful gloss and reflections.",
+                "lighting": "Studio lighting with controlled reflections, soft highlights.",
+                "materials": "Porcelain glaze, clean specular, subtle micro-scratches optional.",
+                "camera": "Product-like framing, centered subject, clean background.",
+                "color_grade": "Clean, minimal, premium.",
+                "avoid": "Overblown reflections, noisy environment maps, clutter."
+            }
+        },
+        {
+            "id": "3D_LOW_POLY_MODERN",
+            "name": "Low-Poly Modern",
+            "recommended_for": [
+                "org_social",
+                "ads_social",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "16:9",
+                "4:5",
+                "1:1"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "Modern low-poly 3D, geometric forms, minimal detail, clean tech vibe.",
+                "lighting": "Soft gradients, subtle shadows, no harsh highlights.",
+                "materials": "Matte surfaces, simple colors, minimal textures.",
+                "camera": "Isometric or simple perspective, clean composition.",
+                "color_grade": "Muted modern palette with accent color.",
+                "avoid": "High-frequency textures, realism creep, messy detail."
+            }
+        },
+        {
+            "id": "3D_NEON_CYBERPUNK",
+            "name": "Neon Cyberpunk 3D (High Energy)",
+            "recommended_for": [
+                "thumbnail",
+                "org_social"
+            ],
+            "best_ratios": [
+                "16:9",
+                "9:16"
+            ],
+            "text_friendliness": "low",
+            "blocks": {
+                "style_rendering": "Futuristic neon cyberpunk scene, high energy, glowing accents, reflective surfaces.",
+                "lighting": "Neon signs, rim lights, fog/haze for glow, high contrast.",
+                "materials": "Glossy metals, wet surfaces, emissive neon elements.",
+                "camera": "Dynamic angle, strong depth, clear focal point.",
+                "color_grade": "Neon palette (magenta/cyan), punchy contrast.",
+                "avoid": "Small text, busy clutter, illegible overlays."
+            }
+        },
+        {
+            "id": "ILL_FLAT_MODERN_MARKETING",
+            "name": "Flat Modern Illustration (Marketing/SaaS)",
+            "recommended_for": [
+                "web_banner",
+                "org_social",
+                "ads_social"
+            ],
+            "best_ratios": [
+                "16:9",
+                "4:5",
+                "1:1"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "Clean flat illustration, simple shapes, modern marketing aesthetic, friendly characters optional.",
+                "lighting": "Minimal shading, soft shadows only.",
+                "materials": "Vector-like surfaces, no texture noise.",
+                "camera": "Straight-on composition, balanced whitespace.",
+                "color_grade": "Brand-friendly palette, high contrast where needed.",
+                "avoid": "Over-detailing, noisy gradients, tiny elements."
+            }
+        },
+        {
+            "id": "ILL_HANDDRAWN_SKETCH",
+            "name": "Hand-drawn Sketch (Pencil/Ink)",
+            "recommended_for": [
+                "org_social",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "4:5",
+                "1:1",
+                "16:9"
+            ],
+            "text_friendliness": "medium",
+            "blocks": {
+                "style_rendering": "Hand-drawn sketch lines, pencil/ink texture, organic imperfections.",
+                "lighting": "Implied shading, crosshatching, minimal realism.",
+                "materials": "Paper grain texture (subtle).",
+                "camera": "Simple framing, subject centered.",
+                "color_grade": "Monochrome or limited accent color.",
+                "avoid": "Photoreal lighting, glossy 3D, heavy noise."
+            }
+        },
+        {
+            "id": "ILL_COMIC_BOLD_INK",
+            "name": "Comic Bold Ink (High Contrast)",
+            "recommended_for": [
+                "thumbnail",
+                "org_social",
+                "ads_social"
+            ],
+            "best_ratios": [
+                "16:9",
+                "4:5",
+                "9:16"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "Bold ink outlines, comic shading, stylized expressions, punchy readability.",
+                "lighting": "Cel shading, strong shadow shapes.",
+                "materials": "Flat fills, halftone optional (controlled).",
+                "camera": "Dynamic framing but clean focal point.",
+                "color_grade": "Saturated comic palette or limited set.",
+                "avoid": "Overbusy halftone, tiny text, muddy colors."
+            }
+        },
+        {
+            "id": "ILL_NEON_OUTLINE",
+            "name": "Neon Outline Illustration",
+            "recommended_for": [
+                "org_social",
+                "thumbnail"
+            ],
+            "best_ratios": [
+                "16:9",
+                "9:16"
+            ],
+            "text_friendliness": "medium",
+            "blocks": {
+                "style_rendering": "Glowing neon line art, dark background, high contrast silhouettes.",
+                "lighting": "Emissive outlines, soft glow, minimal ambient.",
+                "materials": "Vector-like glow strokes, controlled bloom.",
+                "camera": "Centered subject, strong negative space.",
+                "color_grade": "Neon palette on dark base.",
+                "avoid": "Small text, cluttered scene, low contrast."
+            }
+        },
+        {
+            "id": "ILL_WATERCOLOR_SOFT",
+            "name": "Watercolor Soft (Gentle)",
+            "recommended_for": [
+                "org_social",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "4:5",
+                "1:1",
+                "16:9"
+            ],
+            "text_friendliness": "medium",
+            "blocks": {
+                "style_rendering": "Soft watercolor washes, delicate edges, calm and warm feel.",
+                "lighting": "Implied light, no hard shadows.",
+                "materials": "Paper texture subtle, paint bleed controlled.",
+                "camera": "Simple centered composition, plenty whitespace.",
+                "color_grade": "Pastel, gentle contrast.",
+                "avoid": "Harsh edges, high contrast typography, busy details."
+            }
+        },
+        {
+            "id": "MIX_EDITORIAL_FASHION",
+            "name": "Editorial Fashion (Magazine)",
+            "recommended_for": [
+                "ads_social",
+                "thumbnail",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "4:5",
+                "9:16",
+                "16:9"
+            ],
+            "text_friendliness": "medium",
+            "blocks": {
+                "style_rendering": "High-end editorial photography vibe, polished but natural, premium styling.",
+                "lighting": "Studio key light with controlled shadow, clean highlights.",
+                "materials": "Textile detail emphasized, realistic sheen.",
+                "camera": "85mm look, confident framing, strong subject separation.",
+                "color_grade": "Neutral premium grade, slightly muted.",
+                "avoid": "Over-smoothing skin, cheesy HDR, clutter."
+            }
+        },
+        {
+            "id": "MIX_MINIMAL_MONOCHROME_PREMIUM",
+            "name": "Minimal Monochrome Premium",
+            "recommended_for": [
+                "ads_social",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "4:5",
+                "16:9",
+                "1:1"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "Minimal premium look, monochrome or near-monochrome palette, strong negative space.",
+                "lighting": "Soft directional light, clean shadows.",
+                "materials": "Matte surfaces, subtle textures.",
+                "camera": "Centered subject, simple background, crisp silhouette.",
+                "color_grade": "Monochrome with subtle tonal range.",
+                "avoid": "Busy props, noisy textures, low contrast subject."
+            }
+        },
+        {
+            "id": "MIX_PASTEL_SOFT_PREMIUM",
+            "name": "Pastel Soft Premium",
+            "recommended_for": [
+                "ads_social",
+                "org_social",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "4:5",
+                "9:16",
+                "1:1"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "Soft premium pastel aesthetic, clean shapes, gentle textures, calming brand vibe.",
+                "lighting": "Soft diffused light, minimal harsh shadows.",
+                "materials": "Smooth surfaces, subtle fabric texture.",
+                "camera": "Simple framing, lots of whitespace.",
+                "color_grade": "Pastel palette, low-to-mid contrast.",
+                "avoid": "Over-saturation, harsh shadows, clutter."
+            }
+        },
+        {
+            "id": "MIX_RETRO_FILM_GRAIN",
+            "name": "Retro Film (Subtle Grain)",
+            "recommended_for": [
+                "org_social",
+                "thumbnail"
+            ],
+            "best_ratios": [
+                "4:5",
+                "16:9",
+                "1:1"
+            ],
+            "text_friendliness": "medium",
+            "blocks": {
+                "style_rendering": "Retro analog film vibe, subtle grain, slight halation, authentic nostalgia.",
+                "lighting": "Natural or tungsten, gentle contrast.",
+                "materials": "Real textures, controlled grain overlay.",
+                "camera": "35–50mm, candid composition, slight imperfections.",
+                "color_grade": "Warm filmic curve, muted highlights.",
+                "avoid": "Heavy grain, crushed blacks, unreadable overlays."
+            }
+        },
+        {
+            "id": "MIX_ISOMETRIC_INFOGRAPHIC",
+            "name": "Isometric Infographic (Clean)",
+            "recommended_for": [
+                "web_banner",
+                "org_social",
+                "ads_social"
+            ],
+            "best_ratios": [
+                "16:9",
+                "4:5"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "Clean isometric scene, organized elements, infographic clarity, minimal clutter.",
+                "lighting": "Soft ambient + gentle shadows, consistent direction.",
+                "materials": "Simple PBR-lite or flat shading, crisp edges.",
+                "camera": "Isometric 45° top-down, stable perspective.",
+                "color_grade": "Brand palette applied cleanly, high readability.",
+                "avoid": "Perspective mismatch, too many tiny elements, low contrast labels."
+            }
+        },
+        {
+            "id": "UGC_SELFIE_STYLE",
+            "name": "UGC / Selfie Style (Authentic)",
+            "recommended_for": [
+                "ads_social",
+                "stories",
+                "tiktok",
+                "reels"
+            ],
+            "best_ratios": [
+                "9:16",
+                "4:5"
+            ],
+            "text_friendliness": "low",
+            "blocks": {
+                "style_rendering": "Amateur aesthetic, phone camera quality, authentic selfie angle, slightly wide lens distortion.",
+                "lighting": "Natural uncontrolled lighting, maybe ring light reflection in eyes.",
+                "materials": "Real skin texture, imperfections visible, messy background.",
+                "camera": "Front-facing phone camera, arm visible (optional), eye contact.",
+                "color_grade": "No grading, raw phone camera look.",
+                "avoid": "Professional bokeh, studio lighting, perfect composition, 3D render."
+            }
+        },
+        {
+            "id": "ILL_CORPORATE_MEMPHIS_MODERN",
+            "name": "Corporate Memphis Style (Tech/SaaS)",
+            "recommended_for": [
+                "web_banner",
+                "org_social"
+            ],
+            "best_ratios": [
+                "16:9",
+                "4:5",
+                "1:1"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "Flat vector art, exaggerated limbs, small heads, vibrant solid colors, joyful activity.",
+                "lighting": "Flat, no shading.",
+                "materials": "Solid vector fills.",
+                "camera": "Flat 2D plane.",
+                "color_grade": "Bright tech palette (Blue/Purple/Yellow).",
+                "avoid": "Realism, shading, gradients, detailed faces."
+            }
+        },
+        {
+            "id": "TECH_BLUEPRINT_SCHEMATIC",
+            "name": "Technical Blueprint / Schematic",
+            "recommended_for": [
+                "thumbnail",
+                "org_social",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "16:9",
+                "4:5"
+            ],
+            "text_friendliness": "medium",
+            "blocks": {
+                "style_rendering": "White lines on blue/grid background, technical drawing, measurements, exploded view.",
+                "lighting": "Flat technical illustration.",
+                "materials": "Wireframe, dashed lines, grid overlay.",
+                "camera": "Isometric or Orthographic.",
+                "color_grade": "Blueprint blue or dark mode CAD.",
+                "avoid": "Solid surfaces, realistic rendering, messy sketch."
+            }
+        },
+        {
+            "id": "PHO_CLINICAL_CLEAN",
+            "name": "Clinical / Medical Clean",
+            "recommended_for": [
+                "ads_social",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "4:5",
+                "16:9"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "Sterile, bright, trustworthy medical aesthetic, white/blue tones, extremely clean.",
+                "lighting": "Bright high-key lighting, soft shadows.",
+                "materials": "Glass, lab coats, clean metal, healthy skin.",
+                "camera": "Eye level, reliable composition.",
+                "color_grade": "Cool white balance, desaturated cleaning.",
+                "avoid": "Grime, dark shadows, warm tones, mess."
+            }
+        },
+        {
+            "id": "PHO_LUXURY_MACRO",
+            "name": "Luxury Macro (Jewelry/Cosmetics)",
+            "recommended_for": [
+                "ads_social",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "4:5",
+                "9:16",
+                "1:1"
+            ],
+            "text_friendliness": "medium",
+            "blocks": {
+                "style_rendering": "Extreme close-up, macro details, expensive feel, liquid droplets, gold flakes.",
+                "lighting": "Hard light for sparkle, rim light, deep blacks.",
+                "materials": "Gold, diamond, expensive cream, silk.",
+                "camera": "Macro lens (100mm), razor thin DOF.",
+                "color_grade": "High contrast, rich colors.",
+                "avoid": "Wide angle, blurry product, cheap plastic."
+            }
+        },
+        {
+            "id": "PHO_REAL_ESTATE_HDR",
+            "name": "Real Estate HDR (Balanced)",
+            "recommended_for": [
+                "web_banner",
+                "ads_social"
+            ],
+            "best_ratios": [
+                "16:9",
+                "4:5"
+            ],
+            "text_friendliness": "medium",
+            "blocks": {
+                "style_rendering": "Wide angle interior/exterior, perfectly exposed windows and shadows (HDR), inviting.",
+                "lighting": "Natural light turned up, all lights on.",
+                "materials": "Wood floors, clean glass, staged furniture.",
+                "camera": "Wide angle (16-24mm), straight verticals.",
+                "color_grade": "Bright, airy, warm sunlight.",
+                "avoid": "crooked verticals, dark corners, over-saturated HDR."
+            }
+        },
+        {
+            "id": "PHO_FOOD_COMMERCIAL",
+            "name": "Food Commercial (Appetizing)",
+            "recommended_for": [
+                "ads_social",
+                "org_social"
+            ],
+            "best_ratios": [
+                "4:5",
+                "9:16",
+                "1:1"
+            ],
+            "text_friendliness": "low",
+            "blocks": {
+                "style_rendering": "Mouth-watering food photography, steam, fresh droplets, shallow depth of field.",
+                "lighting": "Backlight for steam/texture, large soft fill.",
+                "materials": "Fresh ingredients, condensation, melted cheese/sauce.",
+                "camera": "Macro or 50mm, 45-degree angle.",
+                "color_grade": "Vibrant, slightly warm, high definition.",
+                "avoid": "Dry food, blue tint, flat lighting."
+            }
+        },
+        {
+            "id": "PHO_SPORTS_ACTION_FREEZE",
+            "name": "Sports Action (Freeze Frame)",
+            "recommended_for": [
+                "ads_social",
+                "thumbnail",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "16:9",
+                "9:16",
+                "4:5"
+            ],
+            "text_friendliness": "medium",
+            "blocks": {
+                "style_rendering": "High shutter speed freeze, dynamic pose, sweat/dirt, intense expression.",
+                "lighting": "Dramatic stadium lights or harsh sunlight.",
+                "materials": "Technical fabrics, sweat, motion blur background.",
+                "camera": "Low angle, telephoto lens.",
+                "color_grade": "High contrast, gritty or vibrant.",
+                "avoid": "Motion blur on subject, static pose, boring angle."
+            }
+        },
+        {
+            "id": "ILL_KIDS_PASTEL_BOOK",
+            "name": "Kids / Pastel Book Illustration",
+            "recommended_for": [
+                "org_social",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "1:1",
+                "4:5"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "Soft pencil/crayon texture, cute characters, gentle world, rounded shapes.",
+                "lighting": "Soft, no harsh shadows.",
+                "materials": "Paper grain, watercolor/pencil texture.",
+                "camera": "Eye level (kid's view) or slightly high angle.",
+                "color_grade": "Pastel rainbow, soft pinks/blues/yellows.",
+                "avoid": "Scary shadows, sharp edges, dark themes."
+            }
+        },
+        {
+            "id": "PHO_FINTECH_TRUST_BLUE",
+            "name": "Fintech / Trust Blue (Corporate)",
+            "recommended_for": [
+                "web_banner",
+                "ads_social"
+            ],
+            "best_ratios": [
+                "16:9",
+                "4:5"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "Modern city glass backgrounds, confident diverse people, tech devices, blue overlay.",
+                "lighting": "Corporate clean, blue rim lights.",
+                "materials": "Glass, steel, suits, tablets.",
+                "camera": "Medium shot, looking at future/screens.",
+                "color_grade": "Blue cooling filter, clean whites.",
+                "avoid": "Gritty realism, warm colors, vintage look."
+            }
+        },
+        {
+            "id": "UGC_SELFIE_STYLE",
+            "name": "UGC / Selfie Style (Authentic)",
+            "recommended_for": [
+                "ads_social",
+                "stories",
+                "tiktok",
+                "reels"
+            ],
+            "best_ratios": [
+                "9:16",
+                "4:5"
+            ],
+            "text_friendliness": "low",
+            "blocks": {
+                "style_rendering": "Amateur aesthetic, phone camera quality, authentic selfie angle, slightly wide lens distortion.",
+                "lighting": "Natural uncontrolled lighting, maybe ring light reflection in eyes.",
+                "materials": "Real skin texture, imperfections visible, messy background.",
+                "camera": "Front-facing phone camera, arm visible (optional), eye contact.",
+                "color_grade": "No grading, raw phone camera look.",
+                "avoid": "Professional bokeh, studio lighting, perfect composition, 3D render."
+            }
+        },
+        {
+            "id": "ILL_CORPORATE_MEMPHIS_MODERN",
+            "name": "Corporate Memphis Style (Tech/SaaS)",
+            "recommended_for": [
+                "web_banner",
+                "org_social"
+            ],
+            "best_ratios": [
+                "16:9",
+                "4:5",
+                "1:1"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "Flat vector art, exaggerated limbs, small heads, vibrant solid colors, joyful activity.",
+                "lighting": "Flat, no shading.",
+                "materials": "Solid vector fills.",
+                "camera": "Flat 2D plane.",
+                "color_grade": "Bright tech palette (Blue/Purple/Yellow).",
+                "avoid": "Realism, shading, gradients, detailed faces."
+            }
+        },
+        {
+            "id": "TECH_BLUEPRINT_SCHEMATIC",
+            "name": "Technical Blueprint / Schematic",
+            "recommended_for": [
+                "thumbnail",
+                "org_social",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "16:9",
+                "4:5"
+            ],
+            "text_friendliness": "medium",
+            "blocks": {
+                "style_rendering": "White lines on blue/grid background, technical drawing, measurements, exploded view.",
+                "lighting": "Flat technical illustration.",
+                "materials": "Wireframe, dashed lines, grid overlay.",
+                "camera": "Isometric or Orthographic.",
+                "color_grade": "Blueprint blue or dark mode CAD.",
+                "avoid": "Solid surfaces, realistic rendering, messy sketch."
+            }
+        },
+        {
+            "id": "PHO_CLINICAL_CLEAN",
+            "name": "Clinical / Medical Clean",
+            "recommended_for": [
+                "ads_social",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "4:5",
+                "16:9"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "Sterile, bright, trustworthy medical aesthetic, white/blue tones, extremely clean.",
+                "lighting": "Bright high-key lighting, soft shadows.",
+                "materials": "Glass, lab coats, clean metal, healthy skin.",
+                "camera": "Eye level, reliable composition.",
+                "color_grade": "Cool white balance, desaturated cleaning.",
+                "avoid": "Grime, dark shadows, warm tones, mess."
+            }
+        },
+        {
+            "id": "PHO_LUXURY_MACRO",
+            "name": "Luxury Macro (Jewelry/Cosmetics)",
+            "recommended_for": [
+                "ads_social",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "4:5",
+                "9:16",
+                "1:1"
+            ],
+            "text_friendliness": "medium",
+            "blocks": {
+                "style_rendering": "Extreme close-up, macro details, expensive feel, liquid droplets, gold flakes.",
+                "lighting": "Hard light for sparkle, rim light, deep blacks.",
+                "materials": "Gold, diamond, expensive cream, silk.",
+                "camera": "Macro lens (100mm), razor thin DOF.",
+                "color_grade": "High contrast, rich colors.",
+                "avoid": "Wide angle, blurry product, cheap plastic."
+            }
+        },
+        {
+            "id": "PHO_REAL_ESTATE_HDR",
+            "name": "Real Estate HDR (Balanced)",
+            "recommended_for": [
+                "web_banner",
+                "ads_social"
+            ],
+            "best_ratios": [
+                "16:9",
+                "4:5"
+            ],
+            "text_friendliness": "medium",
+            "blocks": {
+                "style_rendering": "Wide angle interior/exterior, perfectly exposed windows and shadows (HDR), inviting.",
+                "lighting": "Natural light turned up, all lights on.",
+                "materials": "Wood floors, clean glass, staged furniture.",
+                "camera": "Wide angle (16-24mm), straight verticals.",
+                "color_grade": "Bright, airy, warm sunlight.",
+                "avoid": "crooked verticals, dark corners, over-saturated HDR."
+            }
+        },
+        {
+            "id": "PHO_FOOD_COMMERCIAL",
+            "name": "Food Commercial (Appetizing)",
+            "recommended_for": [
+                "ads_social",
+                "org_social"
+            ],
+            "best_ratios": [
+                "4:5",
+                "9:16",
+                "1:1"
+            ],
+            "text_friendliness": "low",
+            "blocks": {
+                "style_rendering": "Mouth-watering food photography, steam, fresh droplets, shallow depth of field.",
+                "lighting": "Backlight for steam/texture, large soft fill.",
+                "materials": "Fresh ingredients, condensation, melted cheese/sauce.",
+                "camera": "Macro or 50mm, 45-degree angle.",
+                "color_grade": "Vibrant, slightly warm, high definition.",
+                "avoid": "Dry food, blue tint, flat lighting."
+            }
+        },
+        {
+            "id": "PHO_SPORTS_ACTION_FREEZE",
+            "name": "Sports Action (Freeze Frame)",
+            "recommended_for": [
+                "ads_social",
+                "thumbnail",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "16:9",
+                "9:16",
+                "4:5"
+            ],
+            "text_friendliness": "medium",
+            "blocks": {
+                "style_rendering": "High shutter speed freeze, dynamic pose, sweat/dirt, intense expression.",
+                "lighting": "Dramatic stadium lights or harsh sunlight.",
+                "materials": "Technical fabrics, sweat, motion blur background.",
+                "camera": "Low angle, telephoto lens.",
+                "color_grade": "High contrast, gritty or vibrant.",
+                "avoid": "Motion blur on subject, static pose, boring angle."
+            }
+        },
+        {
+            "id": "ILL_KIDS_PASTEL_BOOK",
+            "name": "Kids / Pastel Book Illustration",
+            "recommended_for": [
+                "org_social",
+                "web_banner"
+            ],
+            "best_ratios": [
+                "1:1",
+                "4:5"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "Soft pencil/crayon texture, cute characters, gentle world, rounded shapes.",
+                "lighting": "Soft, no harsh shadows.",
+                "materials": "Paper grain, watercolor/pencil texture.",
+                "camera": "Eye level (kid's view) or slightly high angle.",
+                "color_grade": "Pastel rainbow, soft pinks/blues/yellows.",
+                "avoid": "Scary shadows, sharp edges, dark themes."
+            }
+        },
+        {
+            "id": "PHO_FINTECH_TRUST_BLUE",
+            "name": "Fintech / Trust Blue (Corporate)",
+            "recommended_for": [
+                "web_banner",
+                "ads_social"
+            ],
+            "best_ratios": [
+                "16:9",
+                "4:5"
+            ],
+            "text_friendliness": "high",
+            "blocks": {
+                "style_rendering": "Modern city glass backgrounds, confident diverse people, tech devices, blue overlay.",
+                "lighting": "Corporate clean, blue rim lights.",
+                "materials": "Glass, steel, suits, tablets.",
+                "camera": "Medium shot, looking at future/screens.",
+                "color_grade": "Blue cooling filter, clean whites.",
+                "avoid": "Gritty realism, warm colors, vintage look."
+            }
+        }
+    ]
+}

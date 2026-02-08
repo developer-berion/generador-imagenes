@@ -1,0 +1,61 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "match_report.schema.json",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "job_id",
+        "overall_match_score",
+        "dimension_scores",
+        "top_mismatches",
+        "suggested_adjustments"
+    ],
+    "properties": {
+        "job_id": {
+            "type": "string"
+        },
+        "overall_match_score": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100,
+            "description": "0-100 score of how well the result matches the brief"
+        },
+        "dimension_scores": {
+            "type": "object",
+            "required": [
+                "subject",
+                "style",
+                "composition",
+                "text"
+            ],
+            "properties": {
+                "subject": {
+                    "type": "number"
+                },
+                "style": {
+                    "type": "number"
+                },
+                "composition": {
+                    "type": "number"
+                },
+                "text": {
+                    "type": "number"
+                }
+            }
+        },
+        "top_mismatches": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            },
+            "maxItems": 3
+        },
+        "suggested_adjustments": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            },
+            "description": "Actionable prompt tweaks for next run"
+        }
+    }
+}

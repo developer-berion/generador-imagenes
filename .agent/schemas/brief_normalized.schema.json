@@ -1,0 +1,350 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "brief_normalized.schema.json",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "job_id",
+        "mode",
+        "business_context",
+        "goal",
+        "subject",
+        "constraints",
+        "quality_bar",
+        "output_specs",
+        "framing",
+        "safe_zones",
+        "text_in_image"
+    ],
+    "properties": {
+        "job_id": {
+            "type": "string"
+        },
+        "mode": {
+            "type": "string",
+            "enum": [
+                "generate",
+                "edit"
+            ]
+        },
+        "business_context": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "offer",
+                "audience",
+                "channel",
+                "platform_profile",
+                "objective",
+                "cta"
+            ],
+            "properties": {
+                "offer": {
+                    "type": "string"
+                },
+                "audience": {
+                    "type": "string"
+                },
+                "channel": {
+                    "type": "string",
+                    "enum": [
+                        "ads_social",
+                        "org_social",
+                        "web_banner",
+                        "thumbnail"
+                    ]
+                },
+                "platform_profile": {
+                    "type": "string",
+                    "enum": [
+                        "tiktok",
+                        "reels",
+                        "shorts",
+                        "ig_feed",
+                        "stories",
+                        "linkedin_feed",
+                        "youtube_thumbnail",
+                        "web_banner_hero",
+                        "generic"
+                    ],
+                    "description": "Determines strict safe zones and composition rules"
+                },
+                "objective": {
+                    "type": "string",
+                    "enum": [
+                        "awareness",
+                        "leads",
+                        "sales",
+                        "retargeting"
+                    ]
+                },
+                "cta": {
+                    "type": "string"
+                }
+            }
+        },
+        "goal": {
+            "type": "string",
+            "minLength": 3
+        },
+        "subject": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "primary",
+                "details"
+            ],
+            "properties": {
+                "primary": {
+                    "type": "string"
+                },
+                "details": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "constraints": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "must",
+                "must_not"
+            ],
+            "properties": {
+                "must": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    },
+                    "minItems": 1
+                },
+                "must_not": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "quality_bar": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "success_criteria",
+                "acceptable_variations",
+                "deal_breakers"
+            ],
+            "properties": {
+                "success_criteria": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "acceptable_variations": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "deal_breakers": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "output_specs": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "aspect_ratio",
+                "resolution"
+            ],
+            "properties": {
+                "aspect_ratio": {
+                    "type": "string",
+                    "enum": [
+                        "4:5",
+                        "9:16",
+                        "16:9",
+                        "1:1"
+                    ]
+                },
+                "resolution": {
+                    "type": "string",
+                    "enum": [
+                        "1K",
+                        "2K",
+                        "4K"
+                    ]
+                }
+            }
+        },
+        "framing": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "subject_anchor",
+                "keep_subject_fully_visible",
+                "no_critical_content_near_edges",
+                "allow_reframe_if_needed"
+            ],
+            "properties": {
+                "subject_anchor": {
+                    "type": "string",
+                    "enum": [
+                        "center",
+                        "left",
+                        "right"
+                    ]
+                },
+                "keep_subject_fully_visible": {
+                    "type": "boolean"
+                },
+                "no_critical_content_near_edges": {
+                    "type": "boolean"
+                },
+                "allow_reframe_if_needed": {
+                    "type": "boolean"
+                }
+            }
+        },
+        "safe_zones": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "enabled",
+                "top_pct",
+                "bottom_pct",
+                "left_pct",
+                "right_pct"
+            ],
+            "properties": {
+                "enabled": {
+                    "type": "boolean"
+                },
+                "top_pct": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 30
+                },
+                "bottom_pct": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 30
+                },
+                "left_pct": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 20
+                },
+                "right_pct": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 20
+                }
+            }
+        },
+        "text_in_image": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "enabled",
+                "content_exact",
+                "placement",
+                "constraint"
+            ],
+            "properties": {
+                "enabled": {
+                    "type": "boolean"
+                },
+                "content_exact": {
+                    "type": "string"
+                },
+                "placement": {
+                    "type": "string"
+                },
+                "constraint": {
+                    "type": "string",
+                    "enum": [
+                        "NO_OTHER_TEXT"
+                    ]
+                }
+            }
+        }
+    },
+    "allOf": [
+        {
+            "if": {
+                "properties": {
+                    "text_in_image": {
+                        "properties": {
+                            "enabled": {
+                                "const": true
+                            }
+                        }
+                    }
+                }
+            },
+            "then": {
+                "properties": {
+                    "safe_zones": {
+                        "properties": {
+                            "enabled": {
+                                "const": true
+                            }
+                        }
+                    },
+                    "text_in_image": {
+                        "required": [
+                            "content_exact",
+                            "placement"
+                        ],
+                        "properties": {
+                            "content_exact": {
+                                "minLength": 1
+                            },
+                            "placement": {
+                                "minLength": 1
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "if": {
+                "properties": {
+                    "business_context": {
+                        "properties": {
+                            "channel": {
+                                "const": "ads_social"
+                            }
+                        }
+                    }
+                }
+            },
+            "then": {
+                "properties": {
+                    "output_specs": {
+                        "required": [
+                            "aspect_ratio"
+                        ]
+                    },
+                    "safe_zones": {
+                        "properties": {
+                            "enabled": {
+                                "const": true
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "edit_strategy.schema.json",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "job_id",
+        "risk_level",
+        "strategy_selected",
+        "fallback_suggested",
+        "reasoning"
+    ],
+    "properties": {
+        "job_id": {
+            "type": "string"
+        },
+        "risk_level": {
+            "type": "string",
+            "enum": [
+                "LOW",
+                "MED",
+                "HIGH"
+            ],
+            "description": "Risk of model drifting or breaking the image"
+        },
+        "strategy_selected": {
+            "type": "string",
+            "enum": [
+                "direct_edit_instruction",
+                "inpainting_mask_simulated",
+                "reverse_engineer_and_recreate",
+                "multi_step_composite"
+            ]
+        },
+        "fallback_suggested": {
+            "type": "boolean",
+            "description": "If true, suggests abandoning direct edit for recreation"
+        },
+        "reasoning": {
+            "type": "string",
+            "description": "Rationale for the risk level and strategy"
+        }
+    }
+}

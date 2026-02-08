@@ -1,0 +1,23 @@
+{
+    "job_id": "test_job_low_conf",
+    "job_type": "generate_new_image",
+    "confidence_score": 0.4,
+    "has_reference_images": false,
+    "assumptions": [
+        "Assuming aspect ratio 1:1 because input was empty"
+    ],
+    "critical_missing": [
+        "Subject Description",
+        "Platform Channel"
+    ],
+    "next_skill": "SK00_Request_Triage_Router",
+    "output_paths": {
+        "root": "jobs/test_job_low_conf",
+        "intake": "jobs/test_job_low_conf/01_intake",
+        "specs": "jobs/test_job_low_conf/02_specs",
+        "prompts": "jobs/test_job_low_conf/03_prompts",
+        "runs": "jobs/test_job_low_conf/04_runs",
+        "qa": "jobs/test_job_low_conf/05_qa",
+        "delivery": "jobs/test_job_low_conf/06_delivery"
+    }
+}

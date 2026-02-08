@@ -1,0 +1,93 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "job_routing.schema.json",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "job_id",
+        "job_type",
+        "confidence_score",
+        "has_reference_images",
+        "assumptions",
+        "critical_missing",
+        "next_skill",
+        "output_paths"
+    ],
+    "properties": {
+        "job_id": {
+            "type": "string",
+            "minLength": 8
+        },
+        "job_type": {
+            "type": "string",
+            "enum": [
+                "generate_new_image",
+                "edit_existing_image",
+                "reverse_engineer_reference",
+                "brand_redesign_from_reference"
+            ]
+        },
+        "confidence_score": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "description": "0.0 to 1.0 confidence in understanding the request"
+        },
+        "has_reference_images": {
+            "type": "boolean"
+        },
+        "assumptions": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            },
+            "description": "List of assumptions made when request was vague"
+        },
+        "critical_missing": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        },
+        "next_skill": {
+            "type": "string",
+            "minLength": 3
+        },
+        "output_paths": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "root",
+                "intake",
+                "specs",
+                "prompts",
+                "runs",
+                "qa",
+                "delivery"
+            ],
+            "properties": {
+                "root": {
+                    "type": "string"
+                },
+                "intake": {
+                    "type": "string"
+                },
+                "specs": {
+                    "type": "string"
+                },
+                "prompts": {
+                    "type": "string"
+                },
+                "runs": {
+                    "type": "string"
+                },
+                "qa": {
+                    "type": "string"
+                },
+                "delivery": {
+                    "type": "string"
+                }
+            }
+        }
+    }
+}

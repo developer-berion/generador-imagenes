@@ -1,0 +1,47 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "stop_the_line.schema.json",
+    "type": "object",
+    "required": [
+        "job_id",
+        "timestamp",
+        "stage",
+        "status",
+        "block_reasons",
+        "remediation_steps"
+    ],
+    "properties": {
+        "job_id": {
+            "type": "string"
+        },
+        "timestamp": {
+            "type": "string",
+            "format": "date-time"
+        },
+        "stage": {
+            "type": "string",
+            "enum": [
+                "triage",
+                "brief_creation",
+                "prompt_generation",
+                "pre_flight_check"
+            ]
+        },
+        "status": {
+            "type": "string",
+            "const": "BLOCK"
+        },
+        "block_reasons": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        },
+        "remediation_steps": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        }
+    }
+}
